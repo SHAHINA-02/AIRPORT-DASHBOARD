@@ -1,38 +1,118 @@
-# ✈ Dubai Live Flight & Travel Dashboard
+# DUBAI AIRPORT LIVE — Luxury Real-Time Flight Dashboard
 
-A premium, real-time flight tracking and travel information dashboard for Dubai International Airport (DXB). Built with a focus on luxury aesthetics and performance.
+![Status](https://img.shields.io/badge/Status-Production-brightgreen?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+![Deployed](https://img.shields.io/badge/Deployed-Vercel-black?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Live](https://img.shields.io/badge/Data-Live_Refresh-FFD700?style=flat-square)
 
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deploy-black?logo=vercel)](https://vercel.com)
-![Tech Stack](https://img.shields.io/badge/Stack-React%20%7C%20Node.js%20%7C%20Vercel-D4AF37)
+### A Premium Flight Information Display System for Dubai International Airport — Luxury Edition.
 
-## ✨ Features
-- **Live Flight Board**: Auto-refreshing Departures and Arrivals every 10 seconds.
-- **Dynamic Statuses**: Simulated real-time updates for Boarding, Delayed, and Landed flights.
-- **Dubai Weather**: Live localized weather data including UV Index and Sunrise/Sunset.
-- **Terminal Insights**: Visual crowd level monitoring and estimated wait times for Terminals 1, 2, and 3.
-- **Luxury UI**: Dark-themed "Dubai Gold" interface with smooth CSS animations.
+**LIVE DEMO:** https://airport-dashboard-pi.vercel.app
 
-## 🛠 Tech Stack
-- **Frontend**: React (Vite)
-- **Backend**: Node.js Serverless Functions
-- **Styling**: Vanilla CSS (Custom Luxury Design System)
-- **Deployment**: Vercel
-
-## 🚀 Local Setup
-
-1. **Clone the repository**
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-3. **Run the development server**:
-   ```bash
-   npm run dev
-   ```
-4. **Access the dashboard**: Open `http://localhost:5173`
-
-## 🇦🇪 Built for the Dubai Market
-This dashboard is designed to reflect the high standards of the UAE's aviation sector. The color palette uses **#D4AF37 (Metallic Gold)** to mirror the luxury and prestige associated with Dubai's global travel hub.
+> SCREENSHOTS-https://github.com/SHAHINA-02/AIRPORT-DASHBOARD/blob/96b83fdc035a391eaeb8c49cc5fb9b4ba4c5a158/DASHBOARD-SC/Screenshot%202026-04-30%20183508.png
 
 ---
-*Disclaimer: This application uses simulated data for portfolio demonstration purposes.*
+
+## ABOUT
+
+Dubai Airport Live is a luxury-grade flight information dashboard modelled on Dubai International Airport (DXB). The application displays real-time departures, arrivals, flight statuses, live weather conditions, and terminal crowd levels — auto-refreshing every few seconds to simulate a production airport FIDS (Flight Information Display System).
+
+Designed with the premium black and gold aesthetic of Dubai's aviation identity, this project demonstrates real-time data architecture, live UI refresh logic, and dashboard engineering at a professional standard.
+
+---
+
+## HOW IT WORKS
+
+```
+Auto-Refresh Timer (every 4 seconds)
+        ↓
+Weather API  +  Flight Data Engine
+        ↓
+Departures Board  |  Arrivals Board  |  Terminal Crowd Levels
+        ↓
+Live Status Tags: ON TIME / BOARDING / DELAYED (+Xm) / LANDED / DEPARTED
+```
+
+---
+
+## FEATURES
+
+**Live Weather Panel — Dubai Skyline**
+- Current temperature, feels like, humidity, wind speed, UV index
+- Condition badge (e.g. Hazy)
+- Sunrise and sunset times
+- Auto-refreshing display
+
+**Departures Board**
+- Flight number, airline, origin → destination
+- Departure time, terminal, gate
+- Live status: On Time, Boarding, Delayed (with delay duration), Landed
+
+**Arrivals Board**
+- Flight number, airline, origin → destination
+- Arrival time, terminal, gate
+- Live status: On Time, Boarding, Delayed (with delay duration), Departed
+
+**Terminal Crowd Levels**
+- Real-time crowd indicator per terminal (Terminal 1, 2, 3)
+- Colour-coded severity: Very High (red), Medium (yellow), Low (green)
+- Estimated wait time per terminal
+
+**Airlines Covered**
+- Emirates, Etihad, FlyDubai, Air Arabia, Qatar Airways, British Airways, Lufthansa
+
+---
+
+## TECH STACK
+
+| Layer        | Technology              |
+|--------------|-------------------------|
+| Framework    | Next.js 15 (App Router) |
+| Language     | TypeScript              |
+| Styling      | Tailwind CSS            |
+| Data Refresh | Auto-polling / setInterval |
+| Weather      | Weather API integration |
+| Deployment   | Vercel                  |
+
+---
+
+## INSTALLATION
+
+**Prerequisites:** Node.js 18+
+
+```bash
+git clone https://github.com/YOUR_USERNAME/airport-dashboard.git
+cd airport-dashboard
+npm install
+cp .env.example .env.local   # add weather API key if required
+npm run dev
+```
+
+Open `http://localhost:3000` in your browser.
+
+---
+
+## ROADMAP
+
+- [ ] Live flight API integration (AviationStack / FlightAware)
+- [ ] Flight search by number or destination
+- [ ] Push notifications for flight status changes
+- [ ] Arabic language support (RTL)
+- [ ] Abu Dhabi International Airport (AUH) dashboard
+
+---
+
+## AUTHOR
+
+**SHAHINA S** — Full Stack Developer & AI Engineer, UAE
+
+- Portfolio: https://yoursite.com
+- LinkedIn: https://linkedin.com/in/yourhandle
+- Email: you@email.com
+
+---
+
+*MIT License. Open source. Data simulated for portfolio purposes — Luxury Edition.*
+
