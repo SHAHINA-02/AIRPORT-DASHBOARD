@@ -11,7 +11,15 @@
 
 **LIVE DEMO:** https://airport-dashboard-pi.vercel.app
 
-> SCREENSHOTS-https://github.com/SHAHINA-02/AIRPORT-DASHBOARD/blob/96b83fdc035a391eaeb8c49cc5fb9b4ba4c5a158/DASHBOARD-SC/Screenshot%202026-04-30%20183508.png
+ SCREENSHOTS
+ <img width="1892" height="872" alt="Screenshot 2026-04-30 183508" src="https://github.com/user-attachments/assets/6c328265-09f0-48e0-a9ff-ecede72dfb4c" />
+ <img width="1883" height="876" alt="Screenshot 2026-04-30 183518" src="https://github.com/user-attachments/assets/e739bceb-0aff-4fcc-86e4-5a736d9b4065" />
+ <img width="1865" height="859" alt="Screenshot 2026-04-30 183541" src="https://github.com/user-attachments/assets/63683668-e64c-4aac-8f46-fe69130296cd" />
+ <img width="1881" height="877" alt="Screenshot 2026-04-30 183551" src="https://github.com/user-attachments/assets/1fd8385a-e755-4278-969a-cc93a017879f" />
+
+
+
+
 
 ---
 
